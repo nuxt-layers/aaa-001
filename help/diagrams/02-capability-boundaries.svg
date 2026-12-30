@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="430" viewBox="0 0 1100 430" role="img" aria-labelledby="title desc">
+<title id="title">Independent source ownership</title>
+<desc id="desc">Each source supplies its private catalogue and approved inputs through the seven public root operations. Results are owned by callers; no shared registry or retained state.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#496177"/></marker></defs>
+<rect width="1100" height="430" rx="18" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="30" y="39" text-anchor="start" font-size="26" font-weight="700" fill="#172b42">Independent source ownership</text>
+<polyline points="305,133 355,133 355,165 405,165" fill="none" stroke="#496177" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="305,278 355,278 355,245 405,245" fill="none" stroke="#496177" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="695,165 745,165 745,133 795,133" fill="none" stroke="#496177" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="695,245 745,245 745,278 795,278" fill="none" stroke="#496177" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="35" y="87" width="270" height="92" rx="12" fill="#e8f0fb" stroke="#4c78a8" stroke-width="1.8"/><text x="170" y="127" text-anchor="middle" font-size="17" font-weight="650" fill="#172b42">Source A</text><text x="170" y="151" text-anchor="middle" font-size="17" font-weight="450" fill="#172b42">Own catalogue, facts, authority</text>
+<rect x="35" y="232" width="270" height="92" rx="12" fill="#e8f0fb" stroke="#4c78a8" stroke-width="1.8"/><text x="170" y="272" text-anchor="middle" font-size="17" font-weight="650" fill="#172b42">Source B</text><text x="170" y="296" text-anchor="middle" font-size="17" font-weight="450" fill="#172b42">Own catalogue, facts, authority</text>
+<rect x="405" y="120" width="290" height="170" rx="12" fill="#e1f5f1" stroke="#2b8576" stroke-width="1.8"/><text x="550" y="169" text-anchor="middle" font-size="19" font-weight="650" fill="#172b42">Error Normalisation</text><text x="550" y="197" text-anchor="middle" font-size="19" font-weight="450" fill="#172b42">Seven public root operations</text><text x="550" y="225" text-anchor="middle" font-size="19" font-weight="450" fill="#172b42">Pure, synchronous library</text><text x="550" y="253" text-anchor="middle" font-size="19" font-weight="450" fill="#172b42">No provider or registry</text>
+<rect x="795" y="87" width="270" height="92" rx="12" fill="#e1f5f1" stroke="#2b8576" stroke-width="1.8"/><text x="930" y="127" text-anchor="middle" font-size="17" font-weight="650" fill="#172b42">Authorised public view</text><text x="930" y="151" text-anchor="middle" font-size="17" font-weight="450" fill="#172b42">Caller decides how to present</text>
+<rect x="795" y="232" width="270" height="92" rx="12" fill="#eee8fa" stroke="#7965ad" stroke-width="1.8"/><text x="930" y="272" text-anchor="middle" font-size="17" font-weight="650" fill="#172b42">Restricted diagnostic view</text><text x="930" y="296" text-anchor="middle" font-size="17" font-weight="450" fill="#172b42">Source owns outcome and records</text>
+<text x="550" y="410" text-anchor="middle" font-size="15" font-weight="450" fill="#42586d">No framework setup, storage, I/O, cross-call sharing or reverse dependency.</text>
+</g></svg>

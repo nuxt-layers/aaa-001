@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="655" viewBox="0 0 1120 655" role="img" aria-labelledby="title desc">
+<title id="title">Normalisation and disclosure</title>
+<desc id="desc">Normalisation resolves and classifies trusted source facts before independent public and diagnostic projections. Generic fallbacks deny mapped data. References are diagnostic-only.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#496177"/></marker></defs>
+<rect width="1120" height="655" rx="18" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="30" y="39" text-anchor="start" font-size="26" font-weight="700" fill="#172b42">Normalisation and disclosure</text>
+<polyline points="560,130 560,155" fill="none" stroke="#496177" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="560,223 560,246" fill="none" stroke="#496177" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="405,298 330,298" fill="none" stroke="#496177" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="560,350 560,361 330,361 330,377" fill="none" stroke="#496177" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="560,350 560,361 790,361 790,377" fill="none" stroke="#496177" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="330,485 330,506 142,506 142,532" fill="none" stroke="#496177" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="330,485 330,506 402,506 402,532" fill="none" stroke="#496177" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="790,485 790,506 717,506 717,532" fill="none" stroke="#496177" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="790,485 790,506 977,506 977,532" fill="none" stroke="#496177" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="365" y="70" width="390" height="60" rx="12" fill="#e8f0fb" stroke="#4c78a8" stroke-width="1.8"/><text x="560" y="106" text-anchor="middle" font-size="16" font-weight="650" fill="#172b42">Trusted catalogue, code, context and approvals</text>
+<rect x="365" y="155" width="390" height="68" rx="12" fill="#e1f5f1" stroke="#2b8576" stroke-width="1.8"/><text x="560" y="183" text-anchor="middle" font-size="19" font-weight="650" fill="#172b42">Resolve definition and classify</text><text x="560" y="207" text-anchor="middle" font-size="19" font-weight="450" fill="#172b42">Qualify retry against source facts</text>
+<path d="M560 246 L715 298 L560 350 L405 298 Z" fill="#fff3df" stroke="#b77c29" stroke-width="1.8"/><text x="560" y="303" text-anchor="middle" font-size="17" font-weight="650" fill="#172b42">Recognised mapping?</text>
+<rect x="30" y="260" width="300" height="78" rx="12" fill="#eef2f5" stroke="#8596a6" stroke-width="1.8"/><text x="180" y="293" text-anchor="middle" font-size="17" font-weight="650" fill="#172b42">Generic views</text><text x="180" y="317" text-anchor="middle" font-size="17" font-weight="450" fill="#172b42">Diagnostic retains valid outcome</text>
+<path d="M330 377 L490 431 L330 485 L170 431 Z" fill="#fff3df" stroke="#b77c29" stroke-width="1.8"/><text x="330" y="436" text-anchor="middle" font-size="17" font-weight="650" fill="#172b42">Public code approved?</text>
+<path d="M790 377 L950 431 L790 485 L630 431 Z" fill="#fff3df" stroke="#b77c29" stroke-width="1.8"/><text x="790" y="436" text-anchor="middle" font-size="17" font-weight="650" fill="#172b42">Diagnostic approved?</text>
+<rect x="20" y="532" width="245" height="78" rx="12" fill="#eef2f5" stroke="#8596a6" stroke-width="1.8"/><text x="142.5" y="577" text-anchor="middle" font-size="18" font-weight="650" fill="#172b42">Generic public view</text>
+<rect x="280" y="532" width="245" height="78" rx="12" fill="#e1f5f1" stroke="#2b8576" stroke-width="1.8"/><text x="402.5" y="565" text-anchor="middle" font-size="17" font-weight="650" fill="#172b42">Mapped public view</text><text x="402.5" y="589" text-anchor="middle" font-size="17" font-weight="450" fill="#172b42">Approved optional fields</text>
+<rect x="595" y="532" width="245" height="78" rx="12" fill="#eef2f5" stroke="#8596a6" stroke-width="1.8"/><text x="717.5" y="565" text-anchor="middle" font-size="17" font-weight="650" fill="#172b42">Generic diagnostic view</text><text x="717.5" y="589" text-anchor="middle" font-size="17" font-weight="450" fill="#172b42">+ validated outcome</text>
+<rect x="855" y="532" width="245" height="78" rx="12" fill="#eee8fa" stroke="#7965ad" stroke-width="1.8"/><text x="977.5" y="565" text-anchor="middle" font-size="16" font-weight="650" fill="#172b42">Mapped diagnostic view</text><text x="977.5" y="589" text-anchor="middle" font-size="16" font-weight="450" fill="#172b42">Separate reference approvals</text>
+<text x="365" y="285" text-anchor="middle" font-size="16" font-weight="550" fill="#42586d">No</text>
+<text x="577" y="347" text-anchor="start" font-size="16" font-weight="550" fill="#42586d">Yes</text>
+<text x="213" y="500" text-anchor="middle" font-size="16" font-weight="550" fill="#42586d">No</text>
+<text x="375" y="500" text-anchor="middle" font-size="16" font-weight="550" fill="#42586d">Yes</text>
+<text x="745" y="500" text-anchor="middle" font-size="16" font-weight="550" fill="#42586d">No</text>
+<text x="923" y="500" text-anchor="middle" font-size="16" font-weight="550" fill="#42586d">Yes</text>
+<text x="560" y="635" text-anchor="middle" font-size="15" font-weight="450" fill="#42586d">Only the authorised public view crosses the public boundary. Diagnostic references are never public.</text>
+</g></svg>

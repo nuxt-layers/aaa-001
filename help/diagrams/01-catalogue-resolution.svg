@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="490" viewBox="0 0 1100 490" role="img" aria-labelledby="title desc">
+<title id="title">Catalogue resolution</title>
+<desc id="desc">Complete catalogue validation precedes lookup. The first failing rule determines resolution; the source owns the catalogue.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#496177"/></marker></defs>
+<rect width="1100" height="490" rx="18" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="30" y="39" text-anchor="start" font-size="26" font-weight="700" fill="#172b42">Catalogue resolution</text>
+<polyline points="550,127 550,153" fill="none" stroke="#496177" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="550,225 550,245" fill="none" stroke="#496177" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="405,299 330,299" fill="none" stroke="#496177" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="695,299 765,299" fill="none" stroke="#496177" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="910,353 910,367 797,367 797,389" fill="none" stroke="#496177" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="910,353 910,367 987,367 987,389" fill="none" stroke="#496177" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="370" y="69" width="360" height="58" rx="12" fill="#e8f0fb" stroke="#4c78a8" stroke-width="1.8"/><text x="550" y="104" text-anchor="middle" font-size="19" font-weight="650" fill="#172b42">Source catalogue + input code</text>
+<rect x="370" y="153" width="360" height="72" rx="12" fill="#e1f5f1" stroke="#2b8576" stroke-width="1.8"/><text x="550" y="183" text-anchor="middle" font-size="17" font-weight="650" fill="#172b42">Validate schema version, source, revision</text><text x="550" y="207" text-anchor="middle" font-size="17" font-weight="450" fill="#172b42">and every definition; check aliases</text>
+<path d="M550 245 L695 299 L550 353 L405 299 Z" fill="#fff3df" stroke="#b77c29" stroke-width="1.8"/><text x="550" y="293" text-anchor="middle" font-size="17" font-weight="650" fill="#172b42">Catalogue and code</text><text x="550" y="315" text-anchor="middle" font-size="17" font-weight="650" fill="#172b42">valid and compatible?</text>
+<rect x="30" y="258" width="300" height="80" rx="12" fill="#fce9e6" stroke="#b55b50" stroke-width="1.8"/><text x="180" y="292" text-anchor="middle" font-size="17" font-weight="650" fill="#172b42">Invalid / incompatible</text><text x="180" y="316" text-anchor="middle" font-size="17" font-weight="450" fill="#172b42">First failing rule determines state</text>
+<path d="M910 245 L1055 299 L910 353 L765 299 Z" fill="#fff3df" stroke="#b77c29" stroke-width="1.8"/><text x="910" y="304" text-anchor="middle" font-size="17" font-weight="650" fill="#172b42">Matching input code?</text>
+<rect x="710" y="389" width="175" height="62" rx="12" fill="#eef2f5" stroke="#8596a6" stroke-width="1.8"/><text x="797.5" y="426" text-anchor="middle" font-size="19" font-weight="650" fill="#172b42">Unknown</text>
+<rect x="900" y="389" width="175" height="62" rx="12" fill="#e1f5f1" stroke="#2b8576" stroke-width="1.8"/><text x="987.5" y="414" text-anchor="middle" font-size="16" font-weight="650" fill="#172b42">Recognised</text><text x="987.5" y="438" text-anchor="middle" font-size="16" font-weight="450" fill="#172b42">Copied definition</text>
+<text x="368" y="287" text-anchor="middle" font-size="16" font-weight="550" fill="#42586d">No</text>
+<text x="730" y="287" text-anchor="middle" font-size="16" font-weight="550" fill="#42586d">Yes</text>
+<text x="841" y="361" text-anchor="middle" font-size="16" font-weight="550" fill="#42586d">No</text>
+<text x="967" y="361" text-anchor="middle" font-size="16" font-weight="550" fill="#42586d">Yes</text>
+</g></svg>

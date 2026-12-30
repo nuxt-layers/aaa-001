@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="550" viewBox="0 0 1100 550" role="img" aria-labelledby="title desc">
+<title id="title">Security and trust boundaries</title>
+<desc id="desc">Untrusted data is mapped by source-owned code to trusted per-call facts. The library returns bounded projections. The source separately controls public disclosure and provider admission.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#496177"/></marker></defs>
+<rect width="1100" height="550" rx="18" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="30" y="39" text-anchor="start" font-size="26" font-weight="700" fill="#172b42">Security and trust boundaries</text>
+<rect x="340" y="232" width="420" height="112" rx="16" fill="#f7f9fc" stroke="#b9c7d4" stroke-width="1.4" stroke-dasharray="6 5"/>
+<rect x="35" y="65" width="1030" height="140" rx="16" fill="#f7f9fc" stroke="#b9c7d4" stroke-width="1.4" stroke-dasharray="6 5"/>
+<polyline points="320,142 420,142" fill="none" stroke="#496177" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="680,142 780,142" fill="none" stroke="#496177" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="910,174 910,296 730,296" fill="none" stroke="#496177" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="475,327 475,366 207,366 207,396" fill="none" stroke="#496177" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="625,327 625,366 549,366 549,396" fill="none" stroke="#496177" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="702,438 740,438" fill="none" stroke="#496177" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="60" y="109" width="260" height="65" rx="12" fill="#fce9e6" stroke="#b55b50" stroke-width="1.8"/><text x="190" y="147.5" text-anchor="middle" font-size="16" font-weight="650" fill="#172b42">Untrusted failure / request</text>
+<rect x="420" y="109" width="260" height="65" rx="12" fill="#e8f0fb" stroke="#4c78a8" stroke-width="1.8"/><text x="550" y="135.5" text-anchor="middle" font-size="16" font-weight="650" fill="#172b42">Trusted source adapter</text><text x="550" y="159.5" text-anchor="middle" font-size="16" font-weight="450" fill="#172b42">Establishes authority and scope</text>
+<rect x="780" y="109" width="260" height="65" rx="12" fill="#e8f0fb" stroke="#4c78a8" stroke-width="1.8"/><text x="910" y="135.5" text-anchor="middle" font-size="16" font-weight="650" fill="#172b42">Trusted per-call records</text><text x="910" y="159.5" text-anchor="middle" font-size="16" font-weight="450" fill="#172b42">No raw exception payloads</text>
+<rect x="370" y="266" width="360" height="61" rx="12" fill="#e1f5f1" stroke="#2b8576" stroke-width="1.8"/><text x="550" y="302.5" text-anchor="middle" font-size="17" font-weight="650" fill="#172b42">Bounded validation and projection</text>
+<rect x="55" y="396" width="305" height="85" rx="12" fill="#e1f5f1" stroke="#2b8576" stroke-width="1.8"/><text x="207.5" y="420.5" text-anchor="middle" font-size="16" font-weight="650" fill="#172b42">Public trust boundary</text><text x="207.5" y="444.5" text-anchor="middle" font-size="16" font-weight="450" fill="#172b42">Only approved public view</text><text x="207.5" y="468.5" text-anchor="middle" font-size="16" font-weight="450" fill="#172b42">Transport controls concealment</text>
+<rect x="397" y="396" width="305" height="85" rx="12" fill="#eee8fa" stroke="#7965ad" stroke-width="1.8"/><text x="549.5" y="420.5" text-anchor="middle" font-size="16" font-weight="650" fill="#172b42">Restricted source boundary</text><text x="549.5" y="444.5" text-anchor="middle" font-size="16" font-weight="450" fill="#172b42">Diagnostic view and resolution</text><text x="549.5" y="468.5" text-anchor="middle" font-size="16" font-weight="450" fill="#172b42">Re-authorise for current scope</text>
+<rect x="740" y="396" width="305" height="85" rx="12" fill="#eee8fa" stroke="#7965ad" stroke-width="1.8"/><text x="892.5" y="420.5" text-anchor="middle" font-size="16" font-weight="650" fill="#172b42">Separate provider admission</text><text x="892.5" y="444.5" text-anchor="middle" font-size="16" font-weight="450" fill="#172b42">Source independently maps</text><text x="892.5" y="468.5" text-anchor="middle" font-size="16" font-weight="450" fill="#172b42">authorised facts and evidence</text>
+<text x="51" y="89" text-anchor="start" font-size="15" font-weight="650" fill="#42586d">SOURCE TRUST BOUNDARY</text>
+<text x="356" y="256" text-anchor="start" font-size="15" font-weight="650" fill="#42586d">LIBRARY: NO I/O OR RETAINED STATE</text>
+<text x="550" y="530" text-anchor="middle" font-size="15" font-weight="450" fill="#42586d">A syntactically valid value does not establish identity, permission, disclosure safety or custody.</text>
+</g></svg>

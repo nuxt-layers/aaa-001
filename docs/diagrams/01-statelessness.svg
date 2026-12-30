@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="410" viewBox="0 0 1100 410" role="img" aria-labelledby="title desc">
+<title id="title">Statelessness and result independence</title>
+<desc id="desc">Two independent calls receive trusted input and return fresh results. Neither retains call data or depends on external I/O.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#496177"/></marker></defs>
+<rect width="1100" height="410" rx="18" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="30" y="39" text-anchor="start" font-size="26" font-weight="700" fill="#172b42">Statelessness and result independence</text>
+<polyline points="320,128 405,128" fill="none" stroke="#496177" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="695,128 780,128" fill="none" stroke="#496177" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="320,270 405,270" fill="none" stroke="#496177" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="695,270 780,270" fill="none" stroke="#496177" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="45" y="88" width="275" height="80" rx="12" fill="#e8f0fb" stroke="#4c78a8" stroke-width="1.8"/><text x="182.5" y="122" text-anchor="middle" font-size="16" font-weight="650" fill="#172b42">Trusted inputs A</text><text x="182.5" y="146" text-anchor="middle" font-size="16" font-weight="450" fill="#172b42">Catalogue, code, context, approvals</text>
+<rect x="45" y="230" width="275" height="80" rx="12" fill="#e8f0fb" stroke="#4c78a8" stroke-width="1.8"/><text x="182.5" y="264" text-anchor="middle" font-size="16" font-weight="650" fill="#172b42">Trusted inputs B</text><text x="182.5" y="288" text-anchor="middle" font-size="16" font-weight="450" fill="#172b42">Catalogue, code, context, approvals</text>
+<rect x="405" y="88" width="290" height="80" rx="12" fill="#e1f5f1" stroke="#2b8576" stroke-width="1.8"/><text x="550" y="134" text-anchor="middle" font-size="19" font-weight="650" fill="#172b42">Independent call A</text>
+<rect x="405" y="230" width="290" height="80" rx="12" fill="#e1f5f1" stroke="#2b8576" stroke-width="1.8"/><text x="550" y="276" text-anchor="middle" font-size="19" font-weight="650" fill="#172b42">Independent call B</text>
+<rect x="780" y="88" width="275" height="80" rx="12" fill="#eef2f5" stroke="#8596a6" stroke-width="1.8"/><text x="917.5" y="122" text-anchor="middle" font-size="17" font-weight="650" fill="#172b42">Fresh result A</text><text x="917.5" y="146" text-anchor="middle" font-size="17" font-weight="450" fill="#172b42">Owned by caller A</text>
+<rect x="780" y="230" width="275" height="80" rx="12" fill="#eef2f5" stroke="#8596a6" stroke-width="1.8"/><text x="917.5" y="264" text-anchor="middle" font-size="17" font-weight="650" fill="#172b42">Fresh result B</text><text x="917.5" y="288" text-anchor="middle" font-size="17" font-weight="450" fill="#172b42">Owned by caller B</text>
+<text x="550" y="205" text-anchor="middle" font-size="17" font-weight="550" fill="#42586d">No retained state or shared result data</text>
+<text x="550" y="390" text-anchor="middle" font-size="15" font-weight="450" fill="#42586d">Verify independent results, bounded output, absence of external I/O and absence of mutation.</text>
+</g></svg>
